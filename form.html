@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Registration Form</title>
+        <style>
+            input{
+                border-radius: 2px;
+            }
+            .form-box{
+                background-color:bisque;
+                border-color:brown;
+                text-align:center;
+                width: 400px;
+                height:400px;
+                corner-shape: round;
+                border-radius: 8px;
+                margin:180px 540px;
+            }
+            button{
+                background-color:rgb(226, 202, 173);
+                color:rgb(108, 107, 107);
+                border-radius: 5px;    
+                border-width: 0.8px;
+                border-color:brown;  
+            }
+            body{
+                background-color:rgb(231, 200, 162);
+            }
+        </style>
+    </head>
+    <body>
+        <form class="form-box" onsubmit="alert('form submitted successfully..')">
+            <br><br>
+            <h3>Registration Form</h3>
+            <br>
+            <label for="fname">Name:</label>
+            <input  type="text" id="fname" name="fname" placeholder="enter your name" required autofocus><br><br>
+            <label for="femail">email:</label>
+            <input type="text" id="fage" name="femail" placeholder="enter your email" required><br><br>
+             <label for="dates">Date:</label>
+            <input type="date" id="dates"><br><br>
+            <div>Event Type:</div><br>
+            <input type="radio" id="event1">
+            <label for="event1">Online</label>
+            <br><br>
+            <input type="radio" id="event2">
+            <label for="event2">Offline </label><br><br>
+            <button type="submit">submit</button>
+        </form>
+    </body>
+</html>
